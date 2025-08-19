@@ -7,37 +7,49 @@
 
 @layer base {
   :root {
+    /* Instagram-inspired light theme */
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 0 0% 5%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 0 0% 5%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 0 0% 5%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 9%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 0 0% 96%;
+    --accent-foreground: 0 0% 9%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 0 0% 91%;
+    --input: 0 0% 91%;
+    --ring: 0 0% 9%;
 
     --radius: 0.75rem;
 
-    /* Alliance University Brand System */
+    /* Instagram-like sidebar colors */
+    --sidebar-background: 0 0% 98%;
+    --sidebar-border: 0 0% 93%;
+    --sidebar-hover: 0 0% 94%;
+    --sidebar-active: 0 0% 90%;
+
+    /* Event card colors */
+    --event-card: 0 0% 100%;
+    --event-card-hover: 0 0% 98%;
+    --event-shadow: 0 0% 0% / 0.05;
+
+    /* Brand colors (keeping for auth pages) */
     --alliance-navy: 220 100% 25%;
     --alliance-gold: 45 95% 50%;
     --alliance-navy-light: 220 60% 95%;
@@ -78,7 +90,7 @@
 }
 
 @layer components {
-  /* Alliance University Component Variants */
+  /* Auth Components (keeping existing styles) */
   .auth-card {
     @apply bg-white rounded-2xl shadow-2xl border border-gray-100 p-8 w-full max-w-md mx-auto;
   }
@@ -113,6 +125,27 @@
 
   .logo-container {
     @apply relative z-10 p-8 animate-slide-in;
+  }
+
+  /* Dashboard Components */
+  .event-card {
+    @apply bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:shadow-md hover:bg-gray-50/50 transition-all duration-300 cursor-pointer;
+  }
+
+  .sidebar-item {
+    @apply flex items-center gap-3 px-4 py-3 rounded-lg transition-all duration-200 hover:bg-gray-100 cursor-pointer;
+  }
+
+  .sidebar-item-active {
+    @apply bg-gray-100 font-medium;
+  }
+
+  .suggested-card {
+    @apply bg-white rounded-lg p-4 border border-gray-100 hover:bg-gray-50 transition-all duration-200;
+  }
+
+  .chat-preview {
+    @apply flex items-center gap-3 p-3 rounded-lg hover:bg-gray-50 transition-all duration-200 cursor-pointer;
   }
 }
 

@@ -53,7 +53,19 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
-				// Alliance University Brand Colors
+				// Dashboard theme colors
+				sidebar: {
+					background: 'hsl(var(--sidebar-background))',
+					border: 'hsl(var(--sidebar-border))',
+					hover: 'hsl(var(--sidebar-hover))',
+					active: 'hsl(var(--sidebar-active))'
+				},
+				event: {
+					card: 'hsl(var(--event-card))',
+					hover: 'hsl(var(--event-card-hover))',
+					shadow: 'hsl(var(--event-shadow))'
+				},
+				// Brand colors (keeping for auth pages)
 				alliance: {
 					navy: 'hsl(var(--alliance-navy))',
 					gold: 'hsl(var(--alliance-gold))',
