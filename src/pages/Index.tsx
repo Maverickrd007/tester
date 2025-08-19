@@ -9,6 +9,7 @@ import { Separator } from "@/components/ui/separator";
 import { Eye, EyeOff, Mail, Lock } from "lucide-react";
 import AllianceLogo from "@/components/AllianceLogo";
 import GoogleIcon from "@/components/GoogleIcon";
+import { Link } from "react-router-dom";
 
 const Index = () => {
   const [showPassword, setShowPassword] = useState(false);
@@ -248,13 +249,15 @@ const Index = () => {
               >
                 <p className="text-sm text-gray-600">
                   Don't have an account?{" "}
-                  <motion.button 
-                    className="text-alliance-navy hover:text-alliance-navy/80 font-semibold transition-colors"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    Sign Up
-                  </motion.button>
+                  <Link to="/signup">
+                    <motion.span 
+                      className="text-alliance-navy hover:text-alliance-navy/80 font-semibold transition-colors"
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.95 }}
+                    >
+                      Sign Up
+                    </motion.span>
+                  </Link>
                 </p>
               </motion.div>
             </CardContent>
