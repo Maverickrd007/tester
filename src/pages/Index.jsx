@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
@@ -17,7 +16,7 @@ const Index = () => {
   const [password, setPassword] = useState("");
   const navigate = useNavigate();
 
-  const handleLogin = (e: React.FormEvent) => {
+  const handleLogin = (e) => {
     e.preventDefault();
     console.log("Login attempt:", { email, password });
     // Simulate successful login and redirect to dashboard
@@ -80,9 +79,9 @@ const Index = () => {
           transition={{ duration: 1.2, ease: "easeOut" }}
         >
           <img 
-            src="https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2574&q=80"
-            alt="Alliance University Campus"
-            className="w-full h-full object-cover"
+             src="https://images.unsplash.com/photo-1607237138185-eedd9c632b0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2574&q=80"
+             alt="Alliance University Campus"
+             className="w-full h-full object-cover"
           />
         </motion.div>
       </motion.div>

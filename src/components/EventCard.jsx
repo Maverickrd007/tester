@@ -1,17 +1,6 @@
 import { Calendar, Clock, MapPin, Users } from "lucide-react";
 import { motion } from "framer-motion";
 
-interface EventCardProps {
-  title: string;
-  date: string;
-  time: string;
-  location: string;
-  description: string;
-  attendees: number;
-  image?: string;
-  index: number;
-}
-
 const EventCard = ({ 
   title, 
   date, 
@@ -21,7 +10,7 @@ const EventCard = ({
   attendees, 
   image, 
   index 
-}: EventCardProps) => {
+}) => {
   return (
     <motion.div
       className="event-card"

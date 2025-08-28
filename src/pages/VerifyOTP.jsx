@@ -9,7 +9,7 @@ import { useState } from "react";
 const VerifyOTP = () => {
   const [otp, setOtp] = useState("");
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
     if (otp.length === 6) {
       // Handle OTP verification logic here

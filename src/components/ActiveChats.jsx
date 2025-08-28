@@ -1,17 +1,7 @@
 import { MessageCircle, Circle } from "lucide-react";
 import { motion } from "framer-motion";
 
-interface Chat {
-  id: string;
-  name: string;
-  lastMessage: string;
-  timestamp: string;
-  avatar: string;
-  isOnline: boolean;
-  unreadCount?: number;
-}
-
-const activeChats: Chat[] = [
+const activeChats = [
   {
     id: "1",
     name: "Sarah Johnson",

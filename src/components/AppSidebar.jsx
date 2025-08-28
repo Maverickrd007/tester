@@ -18,7 +18,7 @@ import {
   SidebarMenuButton,
   SidebarMenuItem,
   useSidebar,
-} from "@/components/ui/sidebar";
+} from "../components/ui/sidebar";
 
 const items = [
   { title: "Home", url: "/dashboard", icon: Home },
@@ -35,14 +35,14 @@ export function AppSidebar() {
   const location = useLocation();
   const currentPath = location.pathname;
 
-  const isActive = (path: string) => {
+  const isActive = (path) => {
     if (path === "/dashboard") {
       return currentPath === "/dashboard" || currentPath === "/dashboard/";
     }
     return currentPath.startsWith(path);
   };
 
-  const getNavCls = ({ isActive }: { isActive: boolean }) =>
+  const getNavCls = ({ isActive }) =>
     `sidebar-item ${isActive ? "sidebar-item-active" : ""}`;
 
   const collapsed = state === "collapsed";

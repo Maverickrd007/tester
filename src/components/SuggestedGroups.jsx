@@ -1,15 +1,7 @@
 import { Users, Plus } from "lucide-react";
 import { motion } from "framer-motion";
 
-interface Group {
-  id: string;
-  name: string;
-  members: number;
-  image: string;
-  category: string;
-}
-
-const suggestedGroups: Group[] = [
+const suggestedGroups = [
   {
     id: "1",
     name: "Photography Club",
