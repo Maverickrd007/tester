@@ -186,14 +186,15 @@ const Index = () => {
                   animate={{ opacity: 1 }}
                   transition={{ duration: 0.5, delay: 1.3 }}
                 >
-                  <motion.button
-                    type="button"
-                    className="text-sm text-alliance-navy hover:text-alliance-navy/80 font-medium transition-colors"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                  >
-                    Forgot password?
-                  </motion.button>
+                  <Link to="/forgot-password">
+                    <motion.span
+                      className="text-sm text-alliance-navy hover:text-alliance-navy/80 font-medium transition-colors"
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.95 }}
+                    >
+                      Forgot password?
+                    </motion.span>
+                  </Link>
                 </motion.div>
 
                 {/* Login Button */}
